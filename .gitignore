@@ -1,0 +1,12 @@
+# NEVER upload secrets or passwords
+.env
+*password*
+secret*
+*.json
+*/secrets/*
+*oauth*
+cache/
+browser-data/
+sessions/
+logs/
+*.db*
